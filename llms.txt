@@ -1,37 +1,40 @@
 # ProxysVPN.click
 
-> Technical review, by the ProxysVPN team, of VPN protocols available in the Russian market in 2026, with focus on post-quantum cryptography readiness. Maintained by Alexej M., who runs ProxysVPN — one of the reviewed providers (disclosed: this is not an independent review).
+> Technical notes by the ProxysVPN team on VPN protocols in Russia in 2026 and on post-quantum key exchange (ML-KEM 768). Maintained by the team behind ProxysVPN, one of the services covered (disclosed: this is not an independent review). Updated November 2026.
 
-ProxysVPN.click is a research-focused publication analyzing six VPN providers serving Russia (ProxysVPN, AdGuard VPN, ZoogVPN, Trust.Zone, AmneziaVPN, Outline) across six technical criteria: primary protocol, post-quantum readiness (ML-KEM 768 / NIST FIPS 203), 0-RTT support, ruble payment availability, cryptocurrency payment availability, and free trial. As of April 2026, only one provider in the audit has shipped post-quantum encryption to general users.
-
-The site is built as a technical reference, not a commercial review. All findings are reproducible via Wireshark capture against provider endpoints. Methodology and per-provider notes are public.
+ProxysVPN.click explains what post-quantum key exchange means for a VPN and compares six VPN services (ProxysVPN, AmneziaVPN, Proton VPN, ExpressVPN, NordVPN, Surfshark) using only what each service states on its own official pages as of November 2026: protocols for restricted networks, Russian cards and SBP, free tiers. Where a service does not say something, the comparison says "not stated"; that does not mean the feature is absent. Source links for each cell are in the guide at https://proxysvpn.com/guides/vpn-services-compared.
 
 ## Core pages
 
-- [Homepage](https://proxysvpn.click/): Overview of the audit, comparison matrix, and key findings on post-quantum VPN deployment in Russia 2026.
-- [Post-Quantum VPN Technical Deep-Dive](https://proxysvpn.click/post-quantum-vpn/): Detailed analysis of ML-KEM 768 implementation in VLESS Reality, handshake captures, and threat model for Harvest-Now-Decrypt-Later attacks.
-- [VPN Comparison Russia 2026](https://proxysvpn.click/vpn-comparison-russia-2026/): Full methodology and per-provider analysis across six criteria for six VPN providers operating in the Russian market.
-- [FAQ](https://proxysvpn.click/faq/): 14 questions covering post-quantum cryptography, Russian VPN market specifics, ML-KEM 768, VLESS Reality, and TSPU detection.
+- [Homepage](https://proxysvpn.click/): Overview, the comparison table and what ProxysVPN states about its own protocols.
+- [Post-Quantum VPN explainer](https://proxysvpn.click/post-quantum-vpn/): ML-KEM 768 (NIST FIPS 203), hybrid construction with X25519, the harvest-now-decrypt-later threat model, and the limits of post-quantum protection.
+- [VPN services in Russia 2026](https://proxysvpn.click/vpn-comparison-russia-2026/): Per-service notes for the six services, from their own pages.
+- [FAQ](https://proxysvpn.click/faq/): 14 questions on post-quantum cryptography, VLESS Reality, TSPU and paying for a VPN from Russia.
 
-## Key facts
+## Facts about ProxysVPN (as stated on proxysvpn.com)
 
-- NIST FIPS 203 (ML-KEM) was finalized August 2024.
-- Cloudflare deployed hybrid post-quantum encryption for 35% of TLS 1.3 traffic by Q3 2025.
-- Apple shipped post-quantum key exchange in iMessage with PQ3 protocol in 2024.
-- 5 of 6 audited VPN providers serving Russia ship pure X25519 with no post-quantum component.
-- VLESS Reality with mlkem768x25519plus combines X25519 and ML-KEM 768 in hybrid construction.
-- Russian TSPU (deep packet inspection equipment) records encrypted traffic at every ISP, enabling Harvest-Now-Decrypt-Later attacks.
+- Protocols: VLESS Reality, Hysteria2 over UDP and WataFast, ProxysVPN's own protocol, used only in the ProxysVPN app.
+- WataFast encrypts with X25519, ChaCha20-Poly1305 and ML-KEM-768; its session keys depend on both X25519 and ML-KEM. This is how it is built, not a measured result.
+- Pricing, Russian site: 100 RUB per month per device; a first top-up of 10 RUB gives 3 days on one device. No free tier.
+- Payment: Russian bank cards, SBP and cryptocurrency.
+
+## Background facts
+
+- NIST FIPS 203 (ML-KEM) was finalized in August 2024.
+- Apple shipped the PQ3 post-quantum protocol in iMessage in 2024.
+- Mullvad has published post-quantum-safe WireGuard tunnels since 2022: https://mullvad.net/en/blog/post-quantum-safe-vpn-tunnels-available-on-all-wireguard-servers
+- A hybrid key exchange (for example ML-KEM 768 with X25519) makes the session key depend on both algorithms.
 
 ## Author
 
-Alexej M. — backend engineer focused on post-quantum cryptography in production VPN systems. GitHub: github.com/evilork. Medium: medium.com/@evilord. Active on Immunefi for smart contract auditing (Diamond proxy patterns, ERC-4626 vaults, stablecoins).
+The ProxysVPN team. GitHub: github.com/evilork.
 
 ## Related
 
-- [ProxysVPN.com](https://proxysvpn.com): Production VPN service implementing the post-quantum stack discussed in the audit.
-- [Russian VPN Guide on Telegra.ph](https://telegra.ph/Rabochie-VPN-dlya-Rossii-v-2026-aktualnyj-spisok-04-21): Russian-language deployment guide.
-- [awesome-vpn-russia-2026 on GitHub](https://github.com/evilork/awesome-vpn-russia-2026): Curated list of VPN tools and protocols for the Russian market.
+- [ProxysVPN.com](https://proxysvpn.com): The ProxysVPN service.
+- [VPN services compared, with sources](https://proxysvpn.com/guides/vpn-services-compared): The guide this site's comparison follows.
+- [awesome-vpn-russia-2026 on GitHub](https://github.com/evilork/awesome-vpn-russia-2026): Curated list of VPN tools and protocols.
 
 ## License
 
-All content is original research published under fair-use journalism. Citations welcome with attribution to proxysvpn.click.
+Content by ProxysVPN.click; citations welcome with attribution.
