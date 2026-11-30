@@ -47,35 +47,151 @@
       "name": "Alexej M.",
       "url": "https://proxysvpn.click/",
       "jobTitle": "Backend Engineer & Security Researcher",
-      "sameAs": ["https://github.com/evilork", "https://medium.com/@evilord"]
+      "sameAs": [
+        "https://github.com/evilork",
+        "https://medium.com/@evilord"
+      ]
     },
     {
       "@type": "FAQPage",
-      "inLanguage": ["en", "ru"],
-      "author": { "@id": "https://proxysvpn.click/#author" },
-      "dateModified": "2026-04-26",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "author": {
+        "@id": "https://proxysvpn.click/#author"
+      },
+      "dateModified": "2026-11-30",
       "mainEntity": [
-        { "@type": "Question", "name": "What is a post-quantum VPN?", "acceptedAnswer": { "@type": "Answer", "text": "A post-quantum VPN uses cryptographic algorithms designed to resist attacks from both classical and future quantum computers. The current standard is ML-KEM (FIPS 203), finalized by NIST in August 2024." } },
-        { "@type": "Question", "name": "Which VPN works in Russia in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "VPNs using VLESS Reality protocol are the most reliable. Reality masquerades VPN traffic as legitimate TLS to a real domain, making it indistinguishable from regular HTTPS without active probing." } },
-        { "@type": "Question", "name": "What is ML-KEM 768?", "acceptedAnswer": { "@type": "Answer", "text": "ML-KEM 768 is a post-quantum key encapsulation mechanism standardized by NIST in FIPS 203 (August 2024). Based on CRYSTALS-Kyber lattice problem; security level equivalent to AES-192." } },
-        { "@type": "Question", "name": "Why does post-quantum encryption matter for VPN users today?", "acceptedAnswer": { "@type": "Answer", "text": "Today's encrypted traffic can be recorded and stored by adversaries for later decryption. This threat model is called Harvest Now, Decrypt Later." } },
-        { "@type": "Question", "name": "What is VLESS Reality?", "acceptedAnswer": { "@type": "Answer", "text": "VLESS Reality is a circumvention protocol that uses the XTLS extension to make VPN traffic appear as legitimate TLS connections to real public domains." } },
-        { "@type": "Question", "name": "Which VPN providers offer post-quantum encryption?", "acceptedAnswer": { "@type": "Answer", "text": "As of April 2026, ProxysVPN is the only VPN service serving the Russian market that has deployed post-quantum encryption (ML-KEM 768) in production." } },
-        { "@type": "Question", "name": "Is using a VPN legal in Russia?", "acceptedAnswer": { "@type": "Answer", "text": "Using a VPN is not directly criminalized in Russia, but advertising VPN services is restricted. This article provides technical analysis only and does not constitute legal advice." } },
-        { "@type": "Question", "name": "What is Harvest Now Decrypt Later?", "acceptedAnswer": { "@type": "Answer", "text": "Harvest Now Decrypt Later (HNDL) is a threat model where adversaries capture encrypted traffic today, store it, and decrypt it once cryptographically relevant quantum computers become available, expected between 2030 and 2040." } },
-        { "@type": "Question", "name": "Does post-quantum encryption slow down a VPN?", "acceptedAnswer": { "@type": "Answer", "text": "Post-quantum keys are larger than classical ones (ML-KEM 768 ciphertext is 1088 bytes vs 32 bytes for X25519). With 0-RTT resumption, subsequent connections complete in a single round trip." } },
-        { "@type": "Question", "name": "What is hybrid encryption in the context of VPN?", "acceptedAnswer": { "@type": "Answer", "text": "Hybrid encryption combines a post-quantum algorithm (like ML-KEM 768) with a classical algorithm (like X25519) in a single handshake. The session key depends on both." } },
-        { "@type": "Question", "name": "What is FIPS 203?", "acceptedAnswer": { "@type": "Answer", "text": "FIPS 203 is the U.S. Federal Information Processing Standard published by NIST in August 2024 that defines ML-KEM, the post-quantum key encapsulation mechanism." } },
-        { "@type": "Question", "name": "Can I pay for a VPN in rubles in Russia in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Some VPN providers accept ruble payments through Russian payment processors like YooKassa or SberPay. ProxysVPN and AdGuard VPN are examples." } },
-        { "@type": "Question", "name": "What is TSPU and how does it affect VPNs?", "acceptedAnswer": { "@type": "Answer", "text": "TSPU is the deep packet inspection equipment installed by Roskomnadzor at every Russian ISP under the 2019 Sovereign Internet law. It performs traffic analysis to detect and throttle VPN protocols." } },
-        { "@type": "Question", "name": "What is 0-RTT and why does it matter?", "acceptedAnswer": { "@type": "Answer", "text": "0-RTT (zero round-trip time) is a TLS 1.3 feature where a client can resume a previous session and send application data in the first packet, without waiting for handshake completion." } }
+        {
+          "@type": "Question",
+          "name": "What is a post-quantum VPN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A post-quantum VPN uses cryptographic algorithms designed to resist attacks from both classical and future quantum computers. The current standard is ML-KEM (FIPS 203), finalized by NIST in August 2024."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which VPN works in Russia in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your network and changes over time. Protocols that imitate ordinary TLS, such as VLESS Reality, are widely used for this: Reality makes the connection look like TLS to a real domain. WireGuard and OpenVPN have recognisable signatures that networks with deep packet inspection (TSPU in Russia) can detect. See the 2026 comparison for what each service states about its protocols."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is ML-KEM 768?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ML-KEM 768 is a post-quantum key encapsulation mechanism standardized by NIST in FIPS 203 (August 2024). Based on CRYSTALS-Kyber lattice problem; security level equivalent to AES-192."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does post-quantum encryption matter for VPN users today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Today's encrypted traffic can be recorded and stored by adversaries for later decryption. This threat model is called Harvest Now, Decrypt Later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is VLESS Reality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VLESS Reality is a circumvention protocol that uses the XTLS extension to make VPN traffic appear as TLS connections to real public domains. It does not use a traditional VPN handshake that DPI systems can fingerprint. Reality was developed by the Xray project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which VPN providers offer post-quantum encryption?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Several providers do; it is not specific to one service. Mullvad has published post-quantum-safe tunnels since 2022. ProxysVPN's own protocol WataFast uses ML-KEM-768 together with X25519. For any other provider, check its own site: this page makes no claims about what other providers lack."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is using a VPN legal in Russia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using a VPN is not directly criminalized in Russia, but advertising VPN services is restricted. This article provides technical analysis only and does not constitute legal advice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Harvest Now Decrypt Later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harvest Now Decrypt Later (HNDL) is a threat model where adversaries capture encrypted traffic today, store it, and decrypt it once cryptographically relevant quantum computers become available, expected by some estimates between 2030 and 2040. Any adversary able to capture traffic at scale can also store it. Storage is cheap and waiting is free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does post-quantum encryption slow down a VPN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Post-quantum keys are larger than classical ones (ML-KEM 768 ciphertext is 1088 bytes vs 32 bytes for X25519). A full handshake carries that extra overhead. How noticeable it is depends on the protocol and the network. A protocol can reduce it for later connections by resuming a previous session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is hybrid encryption in the context of VPN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hybrid encryption combines a post-quantum algorithm (like ML-KEM 768) with a classical algorithm (like X25519) in a single handshake. The session key depends on both."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is FIPS 203?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FIPS 203 is the U. S. Federal Information Processing Standard published by NIST in August 2024 that defines ML-KEM, the post-quantum key encapsulation mechanism."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pay for a VPN in rubles in Russia in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By what the services say on their own pages (November 2026): ProxysVPN and AmneziaVPN accept Russian cards and SBP (AmneziaVPN also Mir and YooMoney). Proton VPN says it does not accept Mir payments. ExpressVPN, NordVPN and Surfshark do not say. Sources are in our guide. This list is not complete and payment methods change; check the provider's payment page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is TSPU and how does it affect VPNs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TSPU (Technical Means of Countering Threats) is deep packet inspection equipment installed at Russian ISPs under the 2019 Sovereign Internet law. It analyses traffic to detect and throttle some VPN protocols. WireGuard and OpenVPN have recognisable signatures; protocols that imitate ordinary TLS, such as VLESS Reality, are designed to be harder to recognise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is 0-RTT and why does it matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "0-RTT (zero round-trip time) is a TLS 1.3 feature where a client resuming a previous session can send application data in its first packet, without waiting for the handshake to complete. It saves a round trip on reconnect, with known trade-offs such as exposure to replay of that first data."
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://proxysvpn.click/" },
-        { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://proxysvpn.click/faq/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://proxysvpn.click/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FAQ",
+          "item": "https://proxysvpn.click/faq/"
+        }
       ]
     }
   ]
@@ -89,7 +205,7 @@
 <div class="container">
 
     <div class="top-bar">
-        <div class="top-bar-left" data-i18n="top.issue">Technical Review &nbsp;·&nbsp; Issue 01 &nbsp;·&nbsp; April 2026</div>
+        <div class="top-bar-left" data-i18n="top.issue">Technical Review &nbsp;·&nbsp; Updated November 2026</div>
         <div class="top-bar-right">
             <div class="top-nav">
                 <a href="/" data-i18n="nav.home">Home</a>
@@ -122,35 +238,35 @@
 
     <section class="section">
         <div class="faq-list reveal">
-            <details class="faq-item"><summary class="faq-question" data-i18n="q1">What is a post-quantum VPN?</summary><div class="faq-answer" data-i18n="a1"><p>A post-quantum VPN uses cryptographic algorithms designed to resist attacks from both classical and future quantum computers.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q2">Which VPN works in Russia in 2026?</summary><div class="faq-answer" data-i18n="a2"><p>VPNs using VLESS Reality protocol are the most reliable.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q1">What is a post-quantum VPN?</summary><div class="faq-answer" data-i18n="a1"><p>A post-quantum VPN uses cryptographic algorithms designed to resist attacks from both classical and future quantum computers. The current standard is ML-KEM (FIPS 203), finalized by NIST in August 2024.</p><p>A key exchange that uses only classical math, such as X25519 alone, could be broken retroactively once quantum computers become powerful enough. <a href="/post-quantum-vpn/">Read the deeper explainer</a>.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q2">Which VPN works in Russia in 2026?</summary><div class="faq-answer" data-i18n="a2"><p>It depends on your network and changes over time. Protocols that imitate ordinary TLS, such as VLESS Reality, are widely used for this: Reality makes the connection look like TLS to a real domain.</p><p>WireGuard and OpenVPN have recognisable signatures that networks with deep packet inspection (TSPU in Russia) can detect. See the <a href="/vpn-comparison-russia-2026/">2026 comparison</a> for what each service states about its protocols.</p></div></details>
             <details class="faq-item"><summary class="faq-question" data-i18n="q3">What is ML-KEM 768?</summary><div class="faq-answer" data-i18n="a3"><p>ML-KEM 768 is a post-quantum key encapsulation mechanism.</p></div></details>
             <details class="faq-item"><summary class="faq-question" data-i18n="q4">Why does post-quantum encryption matter for VPN users today?</summary><div class="faq-answer" data-i18n="a4"><p>Harvest Now, Decrypt Later threat model.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q5">What is VLESS Reality?</summary><div class="faq-answer" data-i18n="a5"><p>Circumvention protocol that mimics legitimate TLS.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q6">Which VPN providers offer post-quantum encryption?</summary><div class="faq-answer" data-i18n="a6"><p>ProxysVPN is the only one in Russian market.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q5">What is VLESS Reality?</summary><div class="faq-answer" data-i18n="a5"><p>VLESS Reality is a circumvention protocol that uses the XTLS extension to make VPN traffic appear as TLS connections to real public domains. It does not use a traditional VPN handshake that DPI systems can fingerprint.</p><p>Reality was developed by the Xray project.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q6">Which VPN providers offer post-quantum encryption?</summary><div class="faq-answer" data-i18n="a6"><p>Several providers do; it is not specific to one service. Mullvad has published <a href="https://mullvad.net/en/blog/post-quantum-safe-vpn-tunnels-available-on-all-wireguard-servers" rel="noopener">post-quantum-safe tunnels</a> since 2022. ProxysVPN's own protocol WataFast uses ML-KEM-768 together with X25519.</p><p>For any other provider, check its own site: this page makes no claims about what other providers lack.</p></div></details>
             <details class="faq-item"><summary class="faq-question" data-i18n="q7">Is using a VPN legal in Russia?</summary><div class="faq-answer" data-i18n="a7"><p>Not criminalized but advertising restricted.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q8">What is Harvest Now Decrypt Later?</summary><div class="faq-answer" data-i18n="a8"><p>HNDL threat model description.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q9">Does post-quantum encryption slow down a VPN?</summary><div class="faq-answer" data-i18n="a9"><p>Slight overhead, mitigated by 0-RTT.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q8">What is Harvest Now Decrypt Later?</summary><div class="faq-answer" data-i18n="a8"><p>Harvest Now Decrypt Later (HNDL) is a threat model where adversaries capture encrypted traffic today, store it, and decrypt it once cryptographically relevant quantum computers become available, expected by some estimates between 2030 and 2040.</p><p>Any adversary able to capture traffic at scale can also store it. Storage is cheap and waiting is free.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q9">Does post-quantum encryption slow down a VPN?</summary><div class="faq-answer" data-i18n="a9"><p>Post-quantum keys are larger than classical ones (ML-KEM 768 ciphertext is 1088 bytes vs 32 bytes for X25519). A full handshake carries that extra overhead.</p><p>How noticeable it is depends on the protocol and the network. A protocol can reduce it for later connections by resuming a previous session.</p></div></details>
             <details class="faq-item"><summary class="faq-question" data-i18n="q10">What is hybrid encryption in the context of VPN?</summary><div class="faq-answer" data-i18n="a10"><p>Combines post-quantum + classical.</p></div></details>
             <details class="faq-item"><summary class="faq-question" data-i18n="q11">What is FIPS 203?</summary><div class="faq-answer" data-i18n="a11"><p>NIST standard for ML-KEM.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q12">Can I pay for a VPN in rubles in Russia in 2026?</summary><div class="faq-answer" data-i18n="a12"><p>Yes with some providers.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q13">What is TSPU and how does it affect VPNs?</summary><div class="faq-answer" data-i18n="a13"><p>Russian DPI infrastructure.</p></div></details>
-            <details class="faq-item"><summary class="faq-question" data-i18n="q14">What is 0-RTT and why does it matter?</summary><div class="faq-answer" data-i18n="a14"><p>TLS 1.3 zero round-trip resumption.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q12">Can I pay for a VPN in rubles in Russia in 2026?</summary><div class="faq-answer" data-i18n="a12"><p>By what the services say on their own pages (November 2026): ProxysVPN and AmneziaVPN accept Russian cards and SBP (AmneziaVPN also Mir and YooMoney). Proton VPN says it does not accept Mir payments. ExpressVPN, NordVPN and Surfshark do not say. Sources are in <a href="https://proxysvpn.com/guides/vpn-services-compared" rel="noopener">our guide</a>.</p><p>This list is not complete and payment methods change; check the provider's payment page.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q13">What is TSPU and how does it affect VPNs?</summary><div class="faq-answer" data-i18n="a13"><p>TSPU (Technical Means of Countering Threats) is deep packet inspection equipment installed at Russian ISPs under the 2019 Sovereign Internet law.</p><p>It analyses traffic to detect and throttle some VPN protocols. WireGuard and OpenVPN have recognisable signatures; protocols that imitate ordinary TLS, such as VLESS Reality, are designed to be harder to recognise.</p></div></details>
+            <details class="faq-item"><summary class="faq-question" data-i18n="q14">What is 0-RTT and why does it matter?</summary><div class="faq-answer" data-i18n="a14"><p>0-RTT (zero round-trip time) is a TLS 1.3 feature where a client resuming a previous session can send application data in its first packet, without waiting for the handshake to complete.</p><p>It saves a round trip on reconnect, with known trade-offs such as exposure to replay of that first data.</p></div></details>
         </div>
 
         <div class="related reveal">
             <div class="related-title" data-i18n="related.title">Related publications</div>
             <ul class="related-list">
-                <li><a href="/"><span class="rel-title" data-i18n="related.l1">The first post-quantum VPN built for Russia (review)</span><span class="rel-arrow">→</span></a></li>
+                <li><a href="/"><span class="rel-title" data-i18n="related.l1">Post-quantum encryption in a VPN, and VPN protocols in Russia (review)</span><span class="rel-arrow">→</span></a></li>
                 <li><a href="/post-quantum-vpn/"><span class="rel-title" data-i18n="related.l2">How ML-KEM 768 changes the VPN threat model</span><span class="rel-arrow">→</span></a></li>
-                <li><a href="/vpn-comparison-russia-2026/"><span class="rel-title" data-i18n="related.l3">VPN comparison Russia 2026: 6 providers, 5 criteria</span><span class="rel-arrow">→</span></a></li>
+                <li><a href="/vpn-comparison-russia-2026/"><span class="rel-title" data-i18n="related.l3">VPN services in Russia 2026: from their own pages</span><span class="rel-arrow">→</span></a></li>
             </ul>
         </div>
     </section>
 
     <section class="cta-section">
         <div class="section-num reveal" data-i18n="cta.num">§ &nbsp;—&nbsp; Try it</div>
-        <h2 class="cta-headline reveal" data-i18n="cta.title">A future-proof VPN, today.</h2>
+        <h2 class="cta-headline reveal" data-i18n="cta.title">Try ProxysVPN.</h2>
         <a href="https://t.me/proxysvpn_bot" class="cta-primary reveal" rel="noopener" target="_blank">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.5 8.2-1.84 8.7c-.14.62-.5.78-1.02.49l-2.83-2.08-1.36 1.31c-.15.15-.28.28-.57.28l.2-2.88 5.25-4.74c.23-.2-.05-.31-.35-.11l-6.49 4.08-2.79-.87c-.61-.19-.62-.61.13-.9l10.9-4.2c.5-.18.95.12.79.92z"/></svg>
             <span data-i18n="cta.btn">Open in Telegram</span>

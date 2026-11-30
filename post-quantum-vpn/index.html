@@ -6,7 +6,7 @@
 <meta name="yandex-verification" content="27fcbe3c9bc7f1e8" />
 <meta name="msvalidate.01" content="4050D59C4A347F875971D050C105F703" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз - 2026</title>
+<title>Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз — разбор</title>
 <meta name="description" content="Глубокий технический разбор пост-квантовой VPN-криптографии. Почему ML-KEM 768, как работает гибридная конструкция и почему пользователям VPN это важно сегодня.">
 <meta name="keywords" content="post-quantum VPN, ML-KEM 768, FIPS 203, quantum-resistant VPN, harvest now decrypt later, hybrid encryption">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -18,7 +18,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз - 2026">
+<meta property="og:title" content="Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз — разбор">
 <meta property="og:description" content="Глубокий технический разбор пост-квантовой VPN-криптографии. Почему ML-KEM 768, как работает гибридная конструкция и почему пользователям VPN это важно сегодня.">
 <meta property="og:url" content="https://proxysvpn.click/post-quantum-vpn/">
 <meta property="og:image" content="https://proxysvpn.click/og-image.png">
@@ -28,7 +28,7 @@
 <meta property="og:locale:alternate" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз - 2026">
+<meta name="twitter:title" content="Пост-квантовый VPN: как ML-KEM 768 меняет модель угроз — разбор">
 <meta name="twitter:image" content="https://proxysvpn.click/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,7 +47,7 @@
       "description": "An in-depth technical explanation of post-quantum VPN cryptography, FIPS 203, and hybrid encryption.",
       "image": "https://proxysvpn.click/og-image.png",
       "datePublished": "2026-04-26T00:00:00Z",
-      "dateModified": "2026-04-26T00:00:00Z",
+      "dateModified": "2026-11-30T00:00:00Z",
       "inLanguage": ["en", "ru"],
       "author": {
         "@type": "Person",
@@ -79,7 +79,7 @@
 <div class="container">
 
     <div class="top-bar">
-        <div class="top-bar-left" data-i18n="top.issue">Technical Review &nbsp;·&nbsp; Issue 01 &nbsp;·&nbsp; April 2026</div>
+        <div class="top-bar-left" data-i18n="top.issue">Technical Review &nbsp;·&nbsp; Updated November 2026</div>
         <div class="top-bar-right">
             <div class="top-nav">
                 <a href="/" data-i18n="nav.home">Home</a>
@@ -126,15 +126,15 @@
             <p data-i18n="p1.3">For VPNs, the relevant standard is FIPS 203...</p>
 
             <h2 data-i18n="h2">Harvest Now, Decrypt Later</h2>
-            <p data-i18n="p2.1">The threat model has a name...</p>
-            <p data-i18n="p2.2">Estimates for cryptographically relevant...</p>
+            <p data-i18n="p2.1">The threat model has a name: <strong>HNDL</strong>. An adversary with the means to capture traffic at scale also has the means to store it. It does not need to break the encryption now; it can wait.</p>
+            <p data-i18n="p2.2">Estimates for cryptographically relevant quantum computers (CRQC) range from about 2030 to 2040 or later. The NSA's CNSA 2.0 guidance sets 2035 as the date by which national security systems should have moved to post-quantum cryptography. The window for HNDL is the gap between today's traffic capture and tomorrow's CRQC.</p>
             <blockquote data-i18n="quote">If your communications would be sensitive ten years from now, you need post-quantum protection ten years ago. The next best time is today.</blockquote>
 
             <h2 data-i18n="h3">Why lattice-based</h2>
             <p data-i18n="p3.1">ML-KEM rests on the hardness...</p>
             <ul>
-                <li data-i18n="li3.1"><strong>No known quantum speedup.</strong></li>
-                <li data-i18n="li3.2"><strong>Mature analysis.</strong></li>
+                <li data-i18n="li3.1"><strong>No known quantum speedup.</strong> Shor's algorithm efficiently solves discrete logarithm and integer factorization. It is not known to solve MLWE. Grover's algorithm gives only a quadratic speedup on brute-force key search, which the parameter sets take into account.</li>
+                <li data-i18n="li3.2"><strong>Mature analysis.</strong> Lattice cryptography has been studied since the 1990s, and its hardness assumptions have held up under years of academic analysis.</li>
                 <li data-i18n="li3.3"><strong>Reasonable performance.</strong></li>
             </ul>
             <p data-i18n="p3.2">Other candidates...</p>
@@ -142,66 +142,64 @@
             <h2 data-i18n="h4">Why hybrid construction matters</h2>
             <p data-i18n="p4.1">A pure ML-KEM handshake...</p>
             <p data-i18n="p4.2">The pragmatic answer is hybrid construction...</p>
-            <p data-i18n="p4.3">The encryption suite ProxysVPN uses...</p>
+            <p data-i18n="p4.3">ProxysVPN's own protocol WataFast follows this idea: its session keys depend on both X25519 and ML-KEM-768 (this is how it is built, not a measured result). In the Xray ecosystem the same idea appears as a hybrid encryption name such as <code>mlkem768x25519plus</code>, which reads as follows:</p>
             <ul>
-                <li data-i18n="li4.1"><strong>mlkem768</strong></li>
-                <li data-i18n="li4.2"><strong>x25519</strong></li>
-                <li data-i18n="li4.3"><strong>plus</strong></li>
-                <li data-i18n="li4.4"><strong>native</strong></li>
-                <li data-i18n="li4.5"><strong>0rtt</strong></li>
+                <li data-i18n="li4.1"><strong>mlkem768</strong>: ML-KEM at the 768 parameter set, FIPS 203</li>
+                <li data-i18n="li4.2"><strong>x25519</strong>: Curve25519 ECDH, the classical baseline</li>
+                <li data-i18n="li4.3"><strong>plus</strong>: hybrid combination, both must succeed</li>
             </ul>
 
-            <h2 data-i18n="h5">0-RTT and why it matters operationally</h2>
-            <p data-i18n="p5.1">Post-quantum keys are larger...</p>
-            <p data-i18n="p5.2">For a mobile VPN client...</p>
+            <h2 data-i18n="h5">Handshake size and resumption</h2>
+            <p data-i18n="p5.1">Post-quantum keys are larger than classical ones. An ML-KEM 768 ciphertext is 1088 bytes versus 32 bytes for X25519. That is overhead on every full handshake. A protocol can reduce it for later connections by resuming a previous session instead of repeating the full handshake.</p>
+            <p data-i18n="p5.2">For a mobile client that reconnects often (network changes, sleep, app restarts), how the protocol handles resumption decides how noticeable the larger handshake is.</p>
 
-            <h2 data-i18n="h6">What this looks like on the wire</h2>
-            <p data-i18n="p6.1">VLESS Reality plus ML-KEM...</p>
-            <p data-i18n="p6.2">An adversary capturing this traffic in 2026 sees:</p>
+            <h2 data-i18n="h6">How Reality looks on the wire</h2>
+            <p data-i18n="p6.1">VLESS Reality produces a handshake that looks, to a passive observer, like a TLS 1.3 connection to a real public domain. The Reality part handles the masquerade; a post-quantum layer, where one is used, runs inside the encrypted channel.</p>
+            <p data-i18n="p6.2">An adversary capturing such traffic sees:</p>
             <ul>
-                <li data-i18n="li6.1">TCP connection to port 443</li>
-                <li data-i18n="li6.2">TLS ClientHello with SNI</li>
+                <li data-i18n="li6.1">A TCP connection to port 443</li>
+                <li data-i18n="li6.2">A TLS ClientHello naming a real public site</li>
                 <li data-i18n="li6.3">Apparently valid certificate exchange</li>
                 <li data-i18n="li6.4">Encrypted application data</li>
             </ul>
-            <p data-i18n="p6.3">If they store this and bring a CRQC online in 2035...</p>
+            <p data-i18n="p6.3">If they store this and bring a CRQC online years later, they could break the X25519 layer but still could not recover the application data, provided the session key also depended on a post-quantum algorithm such as ML-KEM 768. That is the hybrid guarantee.</p>
 
             <h2 data-i18n="h7">Limitations and honest caveats</h2>
             <p data-i18n="p7.1">Post-quantum is not magic. Some honest limitations:</p>
             <ul>
                 <li data-i18n="li7.1"><strong>It does not protect endpoints.</strong></li>
                 <li data-i18n="li7.2"><strong>Implementation matters.</strong></li>
-                <li data-i18n="li7.3"><strong>Authentication is separate.</strong></li>
-                <li data-i18n="li7.4"><strong>Larger handshake.</strong></li>
+                <li data-i18n="li7.3"><strong>Authentication is separate.</strong> ML-KEM is a KEM, not a signature scheme. Authentication still relies on classical primitives unless ML-DSA (FIPS 204) is also deployed.</li>
+                <li data-i18n="li7.4"><strong>Larger handshake.</strong> The 1KB+ overhead matters on lossy networks. Resuming a session can reduce it for later connections.</li>
             </ul>
 
-            <h2 data-i18n="h8">Why this is not yet standard</h2>
-            <p data-i18n="p8.1">NIST published FIPS 203 in August 2024...</p>
+            <h2 data-i18n="h8">Where VPN providers stand</h2>
+            <p data-i18n="p8.1">NIST published FIPS 203 in August 2024. Providers are at different stages and this changes quickly; check each provider's own pages.</p>
             <ul>
-                <li data-i18n="li8.1">WireGuard's reference implementation...</li>
-                <li data-i18n="li8.2">OpenVPN has draft RFCs...</li>
-                <li data-i18n="li8.3">The Xray ecosystem...</li>
+                <li data-i18n="li8.1">Mullvad has published post-quantum-safe WireGuard tunnels since 2022 (<a href="https://mullvad.net/en/blog/post-quantum-safe-vpn-tunnels-available-on-all-wireguard-servers" rel="noopener">its announcement</a>).</li>
+                <li data-i18n="li8.2">The Xray project, which includes VLESS Reality, supports hybrid ML-KEM encryption for VLESS (see the project's release notes).</li>
+                <li data-i18n="li8.3">ProxysVPN's own protocol WataFast derives its session keys from X25519 and ML-KEM-768 together.</li>
             </ul>
-            <p data-i18n="p8.2">The lag is not technical...</p>
-            <p data-i18n="p8.3">That last reason is also why...</p>
+            <p data-i18n="p8.2">Adoption is not held back by the algorithms, which work. It is operational: integrating post-quantum into existing client stacks, handling key sizes and keeping backward compatibility.</p>
+            <p data-i18n="p8.3">For any provider not named here we make no claim either way: read its own pages.</p>
 
             <h2 data-i18n="h9">What to do</h2>
             <p data-i18n="p9.1">If you operate under any of the following threat models...</p>
             <ul>
                 <li data-i18n="li9.1">You are a journalist, researcher, or activist...</li>
-                <li data-i18n="li9.2">You operate in a jurisdiction with state-level traffic capture...</li>
+                <li data-i18n="li9.2">You operate in a jurisdiction with state-level traffic capture.</li>
                 <li data-i18n="li9.3">You handle commercial information...</li>
             </ul>
             <p data-i18n="p9.2">For ordinary streaming and casual use...</p>
-            <p data-i18n="p9.3">For a side-by-side review...</p>
+            <p data-i18n="p9.3">For a side-by-side look at what six VPN services state on their own pages, see the <a href="/vpn-comparison-russia-2026/">2026 comparison</a>. For a list of related questions, see the <a href="/faq/">FAQ</a>.</p>
 
         </div>
 
         <div class="related reveal">
             <div class="related-title" data-i18n="related.title">Related publications</div>
             <ul class="related-list">
-                <li><a href="/"><span class="rel-title" data-i18n="related.l1">The first post-quantum VPN built for Russia (review)</span><span class="rel-arrow">→</span></a></li>
-                <li><a href="/vpn-comparison-russia-2026/"><span class="rel-title" data-i18n="related.l2">VPN comparison Russia 2026: full methodology</span><span class="rel-arrow">→</span></a></li>
+                <li><a href="/"><span class="rel-title" data-i18n="related.l1">Post-quantum encryption in a VPN, and VPN protocols in Russia (review)</span><span class="rel-arrow">→</span></a></li>
+                <li><a href="/vpn-comparison-russia-2026/"><span class="rel-title" data-i18n="related.l2">VPN services in Russia 2026: from their own pages</span><span class="rel-arrow">→</span></a></li>
                 <li><a href="https://csrc.nist.gov/pubs/fips/203/final" rel="noopener"><span class="rel-title" data-i18n="related.l3">FIPS 203 (NIST official publication)</span><span class="rel-arrow">↗</span></a></li>
             </ul>
         </div>
@@ -209,7 +207,7 @@
 
     <section class="cta-section">
         <div class="section-num reveal" data-i18n="cta.num">§ &nbsp;—&nbsp; Try it</div>
-        <h2 class="cta-headline reveal" data-i18n="cta.title">Future-proof your VPN traffic.</h2>
+        <h2 class="cta-headline reveal" data-i18n="cta.title">Try ProxysVPN.</h2>
         <a href="https://t.me/proxysvpn_bot" class="cta-primary reveal" rel="noopener" target="_blank">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.5 8.2-1.84 8.7c-.14.62-.5.78-1.02.49l-2.83-2.08-1.36 1.31c-.15.15-.28.28-.57.28l.2-2.88 5.25-4.74c.23-.2-.05-.31-.35-.11l-6.49 4.08-2.79-.87c-.61-.19-.62-.61.13-.9l10.9-4.2c.5-.18.95.12.79.92z"/></svg>
             <span data-i18n="cta.btn">Open in Telegram</span>
