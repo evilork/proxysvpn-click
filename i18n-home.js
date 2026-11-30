@@ -91,7 +91,7 @@ window.I18N = {
         "meta.reading.value": "7 minutes",
 
         "s1.num": "§ 01 &nbsp;—&nbsp; The problem",
-        "s1.title": "Today's encrypted traffic is being <em>recorded</em> for tomorrow's decryption.",
+        "s1.title": "Encrypted traffic <em>recorded</em> today could be decrypted tomorrow.",
         "s1.p1": "The threat is called <strong>Harvest Now, Decrypt Later</strong>. An adversary that can record encrypted VPN traffic today can store it. If sufficiently powerful quantum computers arrive, that stored traffic could be decrypted retroactively, so a 2026 connection might become readable in 2030 or 2035.",
         "s1.p2": "For ordinary use this is academic. For dissidents, journalists, and anyone whose past communications could later be weaponised, it is not. The U.S. National Institute of Standards and Technology finalised the first post-quantum cryptography standards in August 2024. <strong>FIPS 203</strong> defined ML-KEM, a key encapsulation mechanism designed to resist both classical and quantum attacks.",
         "s1.p3": "Industry deployment has moved on elsewhere. Cloudflare reports that a large share of the TLS connections it serves already use hybrid post-quantum key agreement (see Cloudflare Radar). Apple shipped <strong>PQ3</strong> in iMessage in 2024. Some VPN providers have shipped post-quantum tunnels too; Mullvad, for one, announced them on all its WireGuard servers in <a href=\"https://mullvad.net/en/blog/post-quantum-safe-vpn-tunnels-available-on-all-wireguard-servers\" rel=\"noopener\">November 2022</a>. For any other provider, check its own site.",
@@ -125,7 +125,7 @@ window.I18N = {
 
         "s4.num": "§ 04 &nbsp;—&nbsp; Implementation details",
         "s4.title": "What ProxysVPN <em>says it ships</em>.",
-        "s4.p1": "As stated on proxysvpn.com: three protocols (VLESS Reality, Hysteria2 over UDP and our own WataFast). WataFast encrypts with standard algorithms (X25519, ChaCha20-Poly1305 and ML-KEM-768) and its session keys depend on both X25519 and ML-KEM. This is how it is built, not a measured result.",
+        "s4.p1": "As stated on proxysvpn.com: VLESS Reality, Hysteria2 over UDP and our own WataFast. WataFast encrypts with standard algorithms (X25519, ChaCha20-Poly1305 and ML-KEM-768) and its session keys depend on both X25519 and ML-KEM. This is how it is built, not a measured result.",
         "spec.protocol.k": "Protocols",
         "spec.kex.k": "WataFast key exchange",
         "spec.kex.v": "X25519 + ML-KEM-768 (hybrid)",
@@ -159,7 +159,7 @@ window.I18N = {
         "cta.title": "Try ProxysVPN.",
         "cta.btn": "Open in Telegram",
         "cta.fallback": "3 days for ₽10 · or <a href=\"https://proxysvpn.com/\" rel=\"noopener\">open the site</a>",
-        "cta.sec": "3 days for ₽10 &nbsp;·&nbsp; No card required &nbsp;·&nbsp; Refund guaranteed",
+        "cta.sec": "3 days for ₽10 &nbsp;·&nbsp; on one device",
 
         "footer.copy": "© 2026 ProxysVPN.click — A technical review by the ProxysVPN team",
         "nav.home": "Home",
@@ -262,7 +262,7 @@ window.I18N = {
         "meta.reading.value": "7 минут",
 
         "s1.num": "§ 01 &nbsp;—&nbsp; Проблема",
-        "s1.title": "Сегодняшний шифрованный трафик <em>записывается</em> ради завтрашней расшифровки.",
+        "s1.title": "Шифрованный трафик, <em>записанный</em> сегодня, могут расшифровать завтра.",
         "s1.p1": "Угроза называется <strong>Harvest Now, Decrypt Later</strong> («собери сейчас, расшифруй позже»). Тот, кто может записывать зашифрованный VPN-трафик сегодня, может его хранить. Если появятся достаточно мощные квантовые компьютеры, сохранённый трафик можно будет расшифровать задним числом, и соединение 2026 года станет читаемым в 2030 или 2035.",
         "s1.p2": "Для обычного пользователя это академическая угроза. Для диссидентов, журналистов и всех, чьи переписки могут быть использованы против них в будущем, — реальная. Национальный институт стандартов и технологий США (NIST) утвердил первые стандарты пост-квантовой криптографии в августе 2024 года. <strong>FIPS 203</strong> определил ML-KEM — механизм инкапсуляции ключей, устойчивый и к классическим, и к квантовым атакам.",
         "s1.p3": "Остальная отрасль двигается дальше. Cloudflare сообщает, что большая доля TLS-соединений, которые она обслуживает, уже использует гибридный пост-квантовый обмен ключами (см. Cloudflare Radar). Apple выпустила <strong>PQ3</strong> в iMessage в 2024 году. Есть и VPN-провайдеры с пост-квантовыми туннелями: например, Mullvad объявил о них на всех WireGuard-серверах в <a href=\"https://mullvad.net/en/blog/post-quantum-safe-vpn-tunnels-available-on-all-wireguard-servers\" rel=\"noopener\">ноябре 2022</a>. По любому другому провайдеру смотрите его собственный сайт.",
@@ -292,7 +292,7 @@ window.I18N = {
 
         "s4.num": "§ 04 &nbsp;—&nbsp; Детали реализации",
         "s4.title": "Что ProxysVPN <em>сообщает о себе</em>.",
-        "s4.p1": "По данным proxysvpn.com: три протокола (VLESS Reality, Hysteria2 поверх UDP и наш собственный WataFast). WataFast шифрует стандартными алгоритмами (X25519, ChaCha20-Poly1305 и ML-KEM-768), и его сеансовые ключи зависят и от X25519, и от ML-KEM. Так он устроен; это не результат измерения.",
+        "s4.p1": "По данным proxysvpn.com: VLESS Reality, Hysteria2 поверх UDP и наш собственный WataFast. WataFast шифрует стандартными алгоритмами (X25519, ChaCha20-Poly1305 и ML-KEM-768), и его сеансовые ключи зависят и от X25519, и от ML-KEM. Так он устроен; это не результат измерения.",
         "spec.protocol.k": "Протоколы",
         "spec.kex.k": "Обмен ключами WataFast",
         "spec.kex.v": "X25519 + ML-KEM-768 (гибрид)",
@@ -326,7 +326,7 @@ window.I18N = {
         "cta.title": "Попробуйте ProxysVPN.",
         "cta.btn": "Открыть в Telegram",
         "cta.fallback": "3 дня за ₽10 · или <a href=\"https://proxysvpn.com/\" rel=\"noopener\">перейти на сайт</a>",
-        "cta.sec": "3 дня за ₽10 &nbsp;·&nbsp; Без карты &nbsp;·&nbsp; Возврат гарантирован",
+        "cta.sec": "3 дня за ₽10 &nbsp;·&nbsp; на одном устройстве",
 
         "footer.copy": "© 2026 ProxysVPN.click — технический обзор от команды ProxysVPN",
         "nav.home": "Главная",

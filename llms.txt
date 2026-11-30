@@ -1,6 +1,6 @@
 # ProxysVPN.click
 
-> Technical notes by the ProxysVPN team on VPN protocols in Russia in 2026 and on post-quantum key exchange (ML-KEM 768). Maintained by Alexej M., who runs ProxysVPN, one of the services covered (disclosed: this is not an independent review). Updated November 2026.
+> Technical notes by the ProxysVPN team on VPN protocols in Russia in 2026 and on post-quantum key exchange (ML-KEM 768). Maintained by the team behind ProxysVPN, one of the services covered (disclosed: this is not an independent review). Updated November 2026.
 
 ProxysVPN.click explains what post-quantum key exchange means for a VPN and compares six VPN services (ProxysVPN, AmneziaVPN, Proton VPN, ExpressVPN, NordVPN, Surfshark) using only what each service states on its own official pages as of November 2026: protocols for restricted networks, Russian cards and SBP, free tiers. Where a service does not say something, the comparison says "not stated"; that does not mean the feature is absent. Source links for each cell are in the guide at https://proxysvpn.com/guides/vpn-services-compared.
 
@@ -27,7 +27,7 @@ ProxysVPN.click explains what post-quantum key exchange means for a VPN and comp
 
 ## Author
 
-Alexej M. GitHub: github.com/evilork. Medium: medium.com/@evilord.
+The ProxysVPN team. GitHub: github.com/evilork.
 
 ## Related
 
