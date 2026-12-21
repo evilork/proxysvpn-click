@@ -116,7 +116,7 @@ window.I18N = {
 
         "s3.num": "§ 03 &nbsp;—&nbsp; Provider comparison",
         "s3.title": "Six VPN services, <em>compared from their own pages</em>.",
-        "s3.p1": "We read the official pages of six VPN services in November 2026: plans, payment methods, downloads and help. Where a service does not say something, the table says so; that does not mean the feature is absent. The same facts, with source links, are in <a href=\"https://proxysvpn.com/guides/vpn-services-compared\" rel=\"noopener\">our guide</a>.",
+        "s3.p1": "We read the official pages of six VPN services in November 2026: plans, payment methods, downloads and help. Where a service does not say something, the table says so; that does not mean the feature is absent. The same facts, with source links, are in <a href=\"https://proksya.com/guides/vpn-services-compared\" rel=\"noopener\">our guide</a>.",
         "s3.p2": 'For the extended methodology and per-provider analysis, see the <a href="/vpn-comparison-russia-2026/">full provider comparison</a>.',
         "th.provider": "Service",
         "th.protocol": "Protocols and modes for restricted networks",
@@ -158,7 +158,7 @@ window.I18N = {
         "cta.num": "§ 06 &nbsp;—&nbsp; Try it",
         "cta.title": "Try ProxysVPN.",
         "cta.btn": "Open in Telegram",
-        "cta.fallback": "3 days for ₽10 · or <a href=\"https://proxysvpn.com/\" rel=\"noopener\">open the site</a>",
+        "cta.fallback": "3 days for ₽10 · or <a href=\"https://proksya.com/\" rel=\"noopener\">open the site</a>",
         "cta.sec": "3 days for ₽10 &nbsp;·&nbsp; on one device",
 
         "footer.copy": "© 2026 ProxysVPN.click — A technical review by the ProxysVPN team",
@@ -283,7 +283,7 @@ window.I18N = {
 
         "s3.num": "§ 03 &nbsp;—&nbsp; Сравнение провайдеров",
         "s3.title": "Шесть VPN-сервисов <em>по их собственным страницам</em>.",
-        "s3.p1": "В ноябре 2026 мы прочитали официальные страницы шести VPN-сервисов: тарифы, способы оплаты, загрузки и справку. Если сервис чего-то не пишет, в таблице так и сказано; это не значит, что возможности нет. Те же факты со ссылками на источники есть в <a href=\"https://proxysvpn.com/guides/vpn-services-compared\" rel=\"noopener\">нашем гайде</a>.",
+        "s3.p1": "В ноябре 2026 мы прочитали официальные страницы шести VPN-сервисов: тарифы, способы оплаты, загрузки и справку. Если сервис чего-то не пишет, в таблице так и сказано; это не значит, что возможности нет. Те же факты со ссылками на источники есть в <a href=\"https://proksya.com/guides/vpn-services-compared\" rel=\"noopener\">нашем гайде</a>.",
         "s3.p2": 'Расширенная методология и анализ каждого провайдера — в <a href="/vpn-comparison-russia-2026/?lang=ru">полном сравнении</a>.',
         "th.provider": "Сервис",
         "th.protocol": "Протоколы и режимы для сетей с ограничениями",
@@ -325,7 +325,7 @@ window.I18N = {
         "cta.num": "§ 06 &nbsp;—&nbsp; Попробовать",
         "cta.title": "Попробуйте ProxysVPN.",
         "cta.btn": "Открыть в Telegram",
-        "cta.fallback": "3 дня за ₽10 · или <a href=\"https://proxysvpn.com/\" rel=\"noopener\">перейти на сайт</a>",
+        "cta.fallback": "3 дня за ₽10 · или <a href=\"https://proksya.com/\" rel=\"noopener\">перейти на сайт</a>",
         "cta.sec": "3 дня за ₽10 &nbsp;·&nbsp; на одном устройстве",
 
         "footer.copy": "© 2026 ProxysVPN.click — технический обзор от команды ProxysVPN",
