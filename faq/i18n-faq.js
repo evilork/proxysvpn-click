@@ -49,7 +49,7 @@ window.I18N = {
         "a11": "<p>FIPS 203 is the U.S. Federal Information Processing Standard published by NIST in August 2024 that defines ML-KEM, the post-quantum key encapsulation mechanism.</p><p>It is one of three post-quantum standards: FIPS 203 for KEM, FIPS 204 for digital signatures (ML-DSA), and FIPS 205 for hash-based signatures (SLH-DSA) as a fallback.</p>",
 
         "q12": "Can I pay for a VPN in rubles in Russia in 2026?",
-        "a12": "<p>By what the services say on their own pages (November 2026): ProxysVPN and AmneziaVPN accept Russian cards and SBP (AmneziaVPN also Mir and YooMoney). Proton VPN says it does not accept Mir payments. ExpressVPN, NordVPN and Surfshark do not say. Sources are in <a href=\"https://proxysvpn.com/guides/vpn-services-compared\" rel=\"noopener\">our guide</a>.</p><p>This list is not complete and payment methods change; check the provider's payment page.</p>",
+        "a12": "<p>By what the services say on their own pages (November 2026): ProxysVPN and AmneziaVPN accept Russian cards and SBP (AmneziaVPN also Mir and YooMoney). Proton VPN says it does not accept Mir payments. ExpressVPN, NordVPN and Surfshark do not say. Sources are in <a href=\"https://proksya.com/guides/vpn-services-compared\" rel=\"noopener\">our guide</a>.</p><p>This list is not complete and payment methods change; check the provider's payment page.</p>",
 
         "q13": "What is TSPU and how does it affect VPNs?",
         "a13": "<p>TSPU (Technical Means of Countering Threats) is deep packet inspection equipment installed at Russian ISPs under the 2019 Sovereign Internet law.</p><p>It analyses traffic to detect and throttle some VPN protocols. WireGuard and OpenVPN have recognisable signatures; protocols that imitate ordinary TLS, such as VLESS Reality, are designed to be harder to recognise.</p>",
@@ -65,7 +65,7 @@ window.I18N = {
         "cta.num": "§ &nbsp;—&nbsp; Try it",
         "cta.title": "Try ProxysVPN.",
         "cta.btn": "Open in Telegram",
-        "cta.fallback": '3 days for ₽10 · or <a href="https://proxysvpn.com/" rel="noopener">open the site</a>',
+        "cta.fallback": '3 days for ₽10 · or <a href="https://proksya.com/" rel="noopener">open the site</a>',
 
         "footer.copy": "© 2026 ProxysVPN.click — A technical review by the ProxysVPN team",
         "nav.home": "Home",
@@ -122,7 +122,7 @@ window.I18N = {
         "a11": "<p>FIPS 203 — Федеральный стандарт обработки информации США, опубликованный NIST в августе 2024 года, определяющий ML-KEM — пост-квантовый механизм инкапсуляции ключей.</p><p>Это один из трёх пост-квантовых стандартов: FIPS 203 для KEM, FIPS 204 для цифровых подписей (ML-DSA) и FIPS 205 для хеш-подписей (SLH-DSA) в качестве запасного варианта.</p>",
 
         "q12": "Можно ли оплатить VPN в рублях в России в 2026?",
-        "a12": "<p>По тому, что сервисы пишут на своих страницах (ноябрь 2026): ProxysVPN и AmneziaVPN принимают российские карты и СБП (AmneziaVPN — ещё «Мир» и ЮMoney). Proton VPN пишет, что платежи по системе «Мир» не принимает. ExpressVPN, NordVPN и Surfshark об этом не пишут. Источники — в <a href=\"https://proxysvpn.com/guides/vpn-services-compared\" rel=\"noopener\">нашем гайде</a>.</p><p>Список неполный, способы оплаты меняются; смотрите страницу оплаты провайдера.</p>",
+        "a12": "<p>По тому, что сервисы пишут на своих страницах (ноябрь 2026): ProxysVPN и AmneziaVPN принимают российские карты и СБП (AmneziaVPN — ещё «Мир» и ЮMoney). Proton VPN пишет, что платежи по системе «Мир» не принимает. ExpressVPN, NordVPN и Surfshark об этом не пишут. Источники — в <a href=\"https://proksya.com/guides/vpn-services-compared\" rel=\"noopener\">нашем гайде</a>.</p><p>Список неполный, способы оплаты меняются; смотрите страницу оплаты провайдера.</p>",
 
         "q13": "Что такое ТСПУ и как оно влияет на VPN?",
         "a13": "<p>ТСПУ (технические средства противодействия угрозам) — оборудование глубокого анализа трафика, установленное у российских провайдеров по закону о суверенном интернете 2019 года.</p><p>Оно анализирует трафик, чтобы обнаруживать и замедлять часть VPN-протоколов. У WireGuard и OpenVPN есть узнаваемые сигнатуры; протоколы, имитирующие обычный TLS, например VLESS Reality, задуманы так, чтобы их было труднее распознать.</p>",
@@ -138,7 +138,7 @@ window.I18N = {
         "cta.num": "§ &nbsp;—&nbsp; Попробовать",
         "cta.title": "Попробуйте ProxysVPN.",
         "cta.btn": "Открыть в Telegram",
-        "cta.fallback": '3 дня за ₽10 · или <a href="https://proxysvpn.com/" rel="noopener">перейти на сайт</a>',
+        "cta.fallback": '3 дня за ₽10 · или <a href="https://proksya.com/" rel="noopener">перейти на сайт</a>',
 
         "footer.copy": "© 2026 ProxysVPN.click — технический обзор от команды ProxysVPN",
         "nav.home": "Главная",

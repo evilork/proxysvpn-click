@@ -93,7 +93,7 @@ window.I18N = {
         "cta.num": "§ &nbsp;—&nbsp; Try it",
         "cta.title": "Try ProxysVPN.",
         "cta.btn": "Open in Telegram",
-        "cta.fallback": '3 days for ₽10 · or <a href="https://proxysvpn.com/" rel="noopener">open the site</a>',
+        "cta.fallback": '3 days for ₽10 · or <a href="https://proksya.com/" rel="noopener">open the site</a>',
 
         "footer.copy": "© 2026 ProxysVPN.click — A technical review by the ProxysVPN team",
         "nav.home": "Home",
@@ -194,7 +194,7 @@ window.I18N = {
         "cta.num": "§ &nbsp;—&nbsp; Попробовать",
         "cta.title": "Попробуйте ProxysVPN.",
         "cta.btn": "Открыть в Telegram",
-        "cta.fallback": '3 дня за ₽10 · или <a href="https://proxysvpn.com/" rel="noopener">перейти на сайт</a>',
+        "cta.fallback": '3 дня за ₽10 · или <a href="https://proksya.com/" rel="noopener">перейти на сайт</a>',
 
         "footer.copy": "© 2026 ProxysVPN.click — технический обзор от команды ProxysVPN",
         "nav.home": "Главная",
